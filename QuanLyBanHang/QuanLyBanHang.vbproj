@@ -143,6 +143,16 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>QuanLySanPhamDataSet1.xsd</DependentUpon>
     </Compile>
+    <Compile Include="QuanLySanPhamDataSet2.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuanLySanPhamDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLySanPhamDataSet3.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuanLySanPhamDataSet3.xsd</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Form1.resx">
@@ -205,6 +215,28 @@
     </None>
     <None Include="QuanLySanPhamDataSet1.xss">
       <DependentUpon>QuanLySanPhamDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLySanPhamDataSet2.xsc">
+      <DependentUpon>QuanLySanPhamDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLySanPhamDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuanLySanPhamDataSet2.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuanLySanPhamDataSet2.xss">
+      <DependentUpon>QuanLySanPhamDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLySanPhamDataSet3.xsc">
+      <DependentUpon>QuanLySanPhamDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLySanPhamDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuanLySanPhamDataSet3.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuanLySanPhamDataSet3.xss">
+      <DependentUpon>QuanLySanPhamDataSet3.xsd</DependentUpon>
     </None>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />

@@ -32,5 +32,15 @@ Represents a strongly typed in-memory cache of data.
 Represents a strongly typed in-memory cache of data.
 </summary>
 </member>
+<member name="T:QuanLyBanHang.QuanLySanPhamDataSet2">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:QuanLyBanHang.QuanLySanPhamDataSet3">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
 </members>
 </doc>

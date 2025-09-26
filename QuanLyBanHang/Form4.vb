@@ -1,21 +1,20 @@
 ﻿
 Public Class frmNV
     Private _DBAccess As New DataBaseAccess()
-    Private Sub loaddataongridview()
-        Dim sqlQuery As String = "SELECT [MNV], [TNV], [CL] FROM [dbo].[NhanVien]"
+    Private Sub loaddataongridview1()
+        Dim sqlQuery As String = "select [MaNV],[TenNV],[CaLam] from  [dbo].[NhanVien]"
         Dim dtable As DataTable = _DBAccess.GetDataTable(sqlQuery)
         Me.dgvNV.DataSource = dtable
         With Me.dgvNV
-            If .Columns.Count >= 3 Then
-                .Columns(0).HeaderText = "Mã NV"
-                .Columns(1).HeaderText = "Tên NV"
-                .Columns(2).HeaderText = "Ca Lam"
-            End If
+            .Columns(0).HeaderText = "Mã NV"
+            .Columns(1).HeaderText = "Tên NV"
+            .Columns(2).HeaderText = "Ca Lam"
+            .Columns(2).Width = 300
         End With
     End Sub
 
     Private Sub frmNV_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        loaddataongridview()
+        loaddataongridview1()
     End Sub
 
     Private Sub btnThem_Click(sender As Object, e As EventArgs) Handles btnThem.Click
@@ -23,7 +22,7 @@ Public Class frmNV
         frm.ShowDialog()
 
         If frm.DialogResult = Windows.Forms.DialogResult.Yes Then
-            loaddataongridview()
+            loaddataongridview1()
         End If
     End Sub
 
@@ -40,7 +39,7 @@ Public Class frmNV
                 Dim sqlQuery As String = String.Format("DELETE FROM NhanVien WHERE MaNV = '{0}'", maSP)
                 If _DBAccess.ExecuteNoneQuery(sqlQuery) Then
                     MessageBox.Show("Xóa Nhân viên thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
-                    loaddataongridview()
+                    loaddataongridview1()
                 Else
                     MessageBox.Show("Lỗi khi xóa nhân viên !", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error)
                 End If
@@ -72,7 +71,7 @@ Public Class frmNV
             frm.ShowDialog()
 
             If frm.DialogResult = Windows.Forms.DialogResult.Yes Then
-                loaddataongridview()
+                loaddataongridview1()
             End If
         Else
             MessageBox.Show("Hãy chọn nhân viên để sửa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
@@ -83,7 +82,5 @@ Public Class frmNV
         Throw New NotImplementedException()
     End Sub
 
-    Private Sub dgvNV_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvNV.CellContentClick
 
-    End Sub
 End Class
